@@ -63,7 +63,7 @@ jobs:
           mkdir -p build_dir
           
           # 2. Copy and rename main.ino so it perfectly matches the folder name
-          cp src/main.ino build_dir/build_dir.ino
+          cp src/*.ino build_dir/build_dir.ino
           
           # 3. Copy all your header and source files into the flat folder
           cp src/*.cpp build_dir/ 2>/dev/null || true
